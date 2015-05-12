@@ -141,8 +141,9 @@ Overview:: Return a relative path of `p` to the current directory or from an opt
 
 Returns:: A relative path, if the paths share a common 'root-name', otherwise `path()`. The relative path returned will satisfy the conditions shown in the following table. The `common` path is the common path that is shared between `p` and `start`. `rel_p` and `rel_start` are the divergent relative paths that remain after the `common` path is removed.
   
+[cols="3",options="header"]
 |===========================================
-|             | `exists(p)` | `!exists(p)` |
+|             | `exists(p)` | `!exists(p)`
   
 | `exists(start)`
 | `equivalent(start/relative(p,start),p)` 
