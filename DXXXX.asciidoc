@@ -69,7 +69,7 @@ The File System TS is based on the `​boost::filesystem` library and it too suf
 
 and it is the subject of several posts on StackOverflow for example:
 
-  * ​link:http://stackoverflow.com/questions/10167382/boostfilesystem-get-relative-path
+  * ​link:http://stackoverflow.com/questions/10167382/boostfilesystem-get-relative-path[http://stackoverflow.com/questions/10167382/boostfilesystem-get-relative-path]
   * link:​http://stackoverflow.com/questions/5772992/get-relative-path-from-two-absolute-paths 
 
 Other languages typically provide a similar function. For example python provides:
