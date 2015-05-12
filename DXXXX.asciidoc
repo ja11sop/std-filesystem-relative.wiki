@@ -10,6 +10,8 @@
 |===============================================
 
 == Abstract
+:!numbered:
+
 This paper proposes the addition of ...
 
 == Introduction
@@ -74,8 +76,11 @@ Other languages typically provide a similar function. For example python provide
 os.path.relpath(path[, start])
 ----
 
-    Return a relative filepath to path either from the current directory or from an optional `starts directory. This is a path computation: the filesystem is not accessed to confirm the existence or nature of `path` or `start`.
+[quote]
+----
+Return a relative filepath to `path` either from the current directory or from an optional `start` directory. This is a path computation: the filesystem is not accessed to confirm the existence or nature of `path` or `start`.
 
-    `start` defaults to `os.curdir`.
+`start` defaults to `os.curdir`
+----
  
 
