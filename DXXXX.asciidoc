@@ -1,7 +1,6 @@
 = Additions to Filesystem supporting Relative Paths
 
-:toc: manual
-:toc-placement: preamble
+:toc: macro
 
 |===============================================
 | Document Number: | DXXXX
@@ -15,6 +14,8 @@
 == Abstract
 
 This paper proposes the addition of ...
+
+toc::[]
 
 :numbered:
 == Introduction
