@@ -1,8 +1,7 @@
 = Additions to Filesystem supporting Relative Paths
 
 :library: Asciidoctor
-:toc: manual
-:toc-placement: preamble
+:toc: macro
 :css-signature: demo
 
 |===============================================
@@ -18,6 +17,8 @@
 == Abstract
 
 This paper proposes the addition of ...
+
+toc::[]
 
 :numbered:
 == Introduction
