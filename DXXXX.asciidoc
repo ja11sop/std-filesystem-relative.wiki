@@ -86,5 +86,77 @@ Return a relative filepath to `path` either from the current directory or from a
 
 `start` defaults to `os.curdir`
 ____
- 
 
+:numbered:
+## Proposal and Design Discussion
+
+Proposal here...
+
+:numbered:
+## Proposed Wording
+
+Modify section:
+
+`6 Header <filesystem> synopsis [fs.filesystem.synopsis]`
+
+by adding the operational functions after `canonical`:
+
+'''
+[source,cpp]
+----
+path normalize(const path& p) noexcept;
+
+path relative(const path& p, const path& to = current_path());
+path relative(const path& p, error_code& ec);
+path relative(const path& p, const path& to, error_code& ec);
+----
+'''
+
+Insert the section:
+
+'''
+15.3 Normalize [fs.op.normalize]
+
+[source,cpp]
+----
+path normalize(const path& p) noexcept;
+----
+
+Overview:: Return a normalized path of `p` by collapsing all redundant current "`.`" and parent "`..`" directory elements.
+
+Returns:: A normalized path which may be relative or absolute but it will not contain any current "`.`" directory element or any parent "`..`" directory elements after the first non-parent element.
+
+'''
+
+15.4 Relative [fs.op.relative]
+
+[source,cpp]
+----
+path relative(const path& p, const path& start = current_path());
+path relative(const path& p, error_code& ec);
+path relative(const path& p, const path& start, error_code& ec);
+----
+
+Overview:: Return a relative path of `p` to the current directory or from an optional `start` path.
+
+Returns:: A relative path, if the paths share a common //root-name//, otherwise `path()`. The relative path returned will satisfy the conditions shown in the following table. The `common` path is the common path that is shared between `p` and `start`. `rel_p` and `rel_start` are the divergent relative paths that remain after the `common` path is removed.
+  
+|===============================================
+| | `exists(p)` | `!exists(p)` |
+  
+| `exists(start)`
+| `equivalent(start/relative(p,start),p)` 
+| `normalize(canonical(start)/relative(p,start)) == canonical(common)/normalize(rel_p)`  
+
+| `!exists(start)` |
+| `normalize(canonical(common)/rel_start)/relative(p,start)) == canonical(p)` 
+| `normalize(start/relative(p,start)) == normalize(p)`
+|===============================================
+
+Throws:: As specified in Error reporting.
+
+Remarks:: `exists(start) && !is_directory(start)` is an error.
+
+'''
+
+and bump all following sections up by 0.2. Update the contents and any cross-references accordingly.
