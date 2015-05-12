@@ -15,7 +15,7 @@ This paper proposes the addition of ...
 
 == Motivation and Scope
 
-The [Filesystem TS - N3940](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3940.html) introduces relative paths.
+The link:http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3940.html[Filesystem TS - N3940] introduces relative paths.
 
 * They are defined in section *4.18 relative path [fs.def.relative-path]* 
 * A decomposition method `relative_path()` is described in section *8.4.9 path decomposition [path.decompose]*
