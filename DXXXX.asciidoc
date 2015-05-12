@@ -1,6 +1,8 @@
 = Additions to Filesystem supporting Relative Paths
 
-:toc: macro
+:library: Asciidoctor
+:toc: manual
+:toc-placement: preamble
 
 |===============================================
 | Document Number: | DXXXX
@@ -14,8 +16,6 @@
 == Abstract
 
 This paper proposes the addition of ...
-
-toc::[]
 
 :numbered:
 == Introduction
@@ -64,13 +64,13 @@ This would return a `path`, if possible, that is relative to `to`. The implement
 
 The File System TS is based on the `​boost::filesystem` library and it too suffers from this anomaly. There are open tickets for this in ​Boost Trac:
 
-  * https://svn.boost.org/trac/boost/ticket/5897[​#5897 Make path relative function]
-  * https://svn.boost.org/trac/boost/ticket/1976​[#1976 Inverse function for complete] 
+  * link:https://svn.boost.org/trac/boost/ticket/5897[​#5897 Make path relative function]
+  * link:https://svn.boost.org/trac/boost/ticket/1976​[#1976 Inverse function for complete] 
 
 and it is the subject of several posts on StackOverflow for example:
 
-  * ​http://stackoverflow.com/questions/10167382/boostfilesystem-get-relative-path
-  * ​http://stackoverflow.com/questions/5772992/get-relative-path-from-two-absolute-paths 
+  * ​link:http://stackoverflow.com/questions/10167382/boostfilesystem-get-relative-path
+  * link:​http://stackoverflow.com/questions/5772992/get-relative-path-from-two-absolute-paths 
 
 Other languages typically provide a similar function. For example python provides:
 
