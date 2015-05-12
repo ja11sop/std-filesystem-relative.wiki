@@ -97,7 +97,7 @@ Proposal here...
 
 Modify section:
 
-`6 Header <filesystem> synopsis [fs.filesystem.synopsis]`
+*6 Header <filesystem> synopsis [fs.filesystem.synopsis]*
 
 by adding the operational functions after `canonical`:
 
@@ -139,19 +139,19 @@ path relative(const path& p, const path& start, error_code& ec);
 
 Overview:: Return a relative path of `p` to the current directory or from an optional `start` path.
 
-Returns:: A relative path, if the paths share a common //root-name//, otherwise `path()`. The relative path returned will satisfy the conditions shown in the following table. The `common` path is the common path that is shared between `p` and `start`. `rel_p` and `rel_start` are the divergent relative paths that remain after the `common` path is removed.
+Returns:: A relative path, if the paths share a common 'root-name', otherwise `path()`. The relative path returned will satisfy the conditions shown in the following table. The `common` path is the common path that is shared between `p` and `start`. `rel_p` and `rel_start` are the divergent relative paths that remain after the `common` path is removed.
   
-|===============================================
-| | `exists(p)` | `!exists(p)` |
+|===========================================
+|             | `exists(p)` | `!exists(p)` |
   
 | `exists(start)`
 | `equivalent(start/relative(p,start),p)` 
 | `normalize(canonical(start)/relative(p,start)) == canonical(common)/normalize(rel_p)`  
 
-| `!exists(start)` |
+| `!exists(start)`
 | `normalize(canonical(common)/rel_start)/relative(p,start)) == canonical(p)` 
 | `normalize(start/relative(p,start)) == normalize(p)`
-|===============================================
+|===========================================
 
 Throws:: As specified in Error reporting.
 
