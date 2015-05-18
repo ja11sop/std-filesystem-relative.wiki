@@ -12,8 +12,11 @@
 
 This paper proposes the addition of ...
 
-  * [1. Introduction](#1--introduction)
-  * [2. Motivation and Scope](#2--motivation-and-scope)
+  * [1. Introduction](#1-introduction)
+  * [2. Motivation and Scope](#2-motivation-and-scope)
+  * [3. Proposal and Design Discussion](#3-proposal-and-design-discussion)
+  * [4. Proposed Wording](#4-proposed-wording)
+  * [Acknowledgements](acknowledgements)
 
 ## 1. Introduction
 
@@ -136,3 +139,7 @@ path relative(const path& p, const path& start, error_code& ec);
 ----
 
 and bump all following sections up by 0.2. Update the contents and any cross-references accordingly.
+
+## Acknowledgements
+
+Todo
