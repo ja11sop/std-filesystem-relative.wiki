@@ -12,6 +12,8 @@
 
 This paper proposes the addition of ...
 
+## Table of Contents
+
   * [1. Introduction](#1-introduction)
   * [2. Motivation and Scope](#2-motivation-and-scope)
   * [3. Proposal and Design Discussion](#3-proposal-and-design-discussion)
