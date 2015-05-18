@@ -12,6 +12,9 @@
 
 This paper proposes the addition of ...
 
+  * [1. Introduction](#1--introduction)
+  * [2. Motivation and Scope](#2--motivation-and-scope)
+
 ## 1. Introduction
 
 The [Filesystem TS - N3940](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3940.html) introduces relative paths.
@@ -74,7 +77,6 @@ Other languages typically provide a similar function. For example python provide
 ## 3. Proposal and Design Discussion
 
 Proposal here...
-
 
 ## 4. Proposed Wording
 
