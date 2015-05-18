@@ -16,7 +16,7 @@ This paper proposes the addition of ...
   * [2. Motivation and Scope](#2-motivation-and-scope)
   * [3. Proposal and Design Discussion](#3-proposal-and-design-discussion)
   * [4. Proposed Wording](#4-proposed-wording)
-  * [Acknowledgements](acknowledgements)
+  * [Acknowledgements](#acknowledgements)
 
 ## 1. Introduction
 
